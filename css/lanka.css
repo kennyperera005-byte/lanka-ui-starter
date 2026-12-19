@@ -1,0 +1,290 @@
+/* Lanka UI Starter — base styles and components.
+   Depends on tokens.css (and fonts.css for the bundled fonts). */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--lk-canvas);
+  color: var(--lk-ink);
+  font-family: var(--lk-font, var(--lk-font-latin));
+  font-size: calc(var(--lk-size-md) * var(--lk-scale));
+  line-height: var(--lk-leading-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Any element with its own lang picks up that language's font and rhythm */
+[lang] {
+  font-family: var(--lk-font, var(--lk-font-latin));
+  line-height: var(--lk-leading-body);
+}
+
+/* Long Sinhala and Tamil words: wrap rather than overflow */
+p, li, dd, dt, label, button, .lk-btn, h1, h2, h3, h4 {
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4 {
+  line-height: var(--lk-leading-tight);
+  margin: 0 0 var(--lk-space-3);
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+/* Letter-spacing can switch off ligatures and conjuncts */
+:lang(si) :is(h1, h2, h3, h4), :lang(ta) :is(h1, h2, h3, h4),
+h1:lang(si), h2:lang(si), h3:lang(si), h4:lang(si),
+h1:lang(ta), h2:lang(ta), h3:lang(ta), h4:lang(ta) { letter-spacing: 0; }
+h1 { font-size: calc(var(--lk-size-2xl) * var(--lk-scale)); }
+h2 { font-size: calc(var(--lk-size-xl) * var(--lk-scale)); }
+h3 { font-size: calc(var(--lk-size-lg) * var(--lk-scale)); }
+
+:focus-visible {
+  outline: 3px solid var(--lk-focus);
+  outline-offset: 2px;
+}
+
+.lk-visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Button ---------- */
+.lk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lk-space-2);
+  min-height: var(--lk-touch);
+  min-width: var(--lk-touch);
+  padding: var(--lk-space-2) var(--lk-space-5);
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  font-size: calc(var(--lk-size-md) * var(--lk-scale));
+  line-height: var(--lk-leading-tight);
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s var(--lk-ease), border-color 0.2s var(--lk-ease), transform 0.2s var(--lk-ease);
+}
+.lk-btn:active { transform: translateY(1px); }
+.lk-btn[disabled] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.lk-btn--primary { background: var(--lk-ink); color: #fff; }
+.lk-btn--primary:hover { background: #2A2C31; }
+.lk-btn--accent { background: var(--lk-accent); color: var(--lk-accent-ink); }
+.lk-btn--accent:hover { background: #F2BA00; }
+.lk-btn--secondary { background: var(--lk-surface); color: var(--lk-ink); border-color: var(--lk-line-strong); }
+.lk-btn--secondary:hover { background: var(--lk-info-soft); }
+.lk-btn--ghost { background: transparent; color: var(--lk-ink); }
+.lk-btn--ghost:hover { background: rgba(20, 21, 24, 0.06); }
+.lk-btn--danger { background: var(--lk-danger); color: #fff; }
+.lk-btn--danger:hover { background: #8D1F17; }
+.lk-btn--block { width: 100%; }
+
+/* ---------- Text field ---------- */
+.lk-field { display: grid; gap: var(--lk-space-1); margin-bottom: var(--lk-space-4); }
+.lk-field__label { font-weight: 600; font-size: calc(var(--lk-size-sm) * var(--lk-scale)); }
+.lk-field__required { color: var(--lk-danger); margin-inline-start: 2px; }
+.lk-field__input {
+  min-height: var(--lk-touch);
+  width: 100%;
+  padding: var(--lk-space-2) var(--lk-space-4);
+  border: 1px solid var(--lk-line-strong);
+  border-radius: var(--lk-radius-sm);
+  background: var(--lk-surface);
+  color: var(--lk-ink);
+  font: inherit;
+  font-size: calc(var(--lk-size-md) * var(--lk-scale));
+  line-height: var(--lk-leading-tight);
+}
+.lk-field__input:hover { border-color: var(--lk-ink-soft); }
+.lk-field__input[aria-invalid="true"] { border-color: var(--lk-danger); border-width: 2px; }
+.lk-field__help { color: var(--lk-ink-soft); font-size: calc(var(--lk-size-sm) * var(--lk-scale)); margin: 0; }
+.lk-field__error { color: var(--lk-danger); font-size: calc(var(--lk-size-sm) * var(--lk-scale)); font-weight: 600; margin: 0; }
+.lk-field__error:empty { display: none; }
+.lk-field__row { display: flex; gap: var(--lk-space-2); align-items: center; }
+.lk-field__row .lk-field__input { flex: 1; }
+
+/* ---------- Language switcher ---------- */
+.lk-switcher {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--lk-space-1);
+  padding: var(--lk-space-1);
+  border-radius: 999px;
+  background: var(--lk-surface);
+  border: 1px solid var(--lk-line);
+}
+.lk-switcher__option {
+  font: inherit;
+  min-height: var(--lk-touch);
+  min-width: 44px;
+  padding: var(--lk-space-1) var(--lk-space-4);
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--lk-ink);
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.6;
+}
+.lk-switcher__option[aria-pressed="true"] { background: var(--lk-ink); color: #fff; }
+.lk-switcher__option:hover:not([aria-pressed="true"]) { background: var(--lk-info-soft); }
+.lk-switcher__option[lang="si"] { font-family: var(--lk-font-si); }
+.lk-switcher__option[lang="ta"] { font-family: var(--lk-font-ta); }
+
+/* ---------- Card ---------- */
+.lk-card {
+  background: var(--lk-surface);
+  border: 1px solid var(--lk-line);
+  border-radius: var(--lk-radius);
+  padding: var(--lk-space-5);
+  box-shadow: var(--lk-shadow);
+}
+.lk-card__title { margin-bottom: var(--lk-space-2); }
+.lk-card__meta { color: var(--lk-ink-soft); font-size: calc(var(--lk-size-sm) * var(--lk-scale)); margin: 0 0 var(--lk-space-3); }
+.lk-card__actions { display: flex; flex-wrap: wrap; gap: var(--lk-space-2); margin-top: var(--lk-space-4); }
+
+/* ---------- Alert ---------- */
+.lk-alert {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--lk-space-3);
+  align-items: start;
+  padding: var(--lk-space-3) var(--lk-space-4);
+  border-radius: var(--lk-radius-sm);
+  border: 1px solid var(--lk-line);
+  background: var(--lk-info-soft);
+}
+.lk-alert__icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-family: var(--lk-font-latin);
+  font-size: 14px;
+  line-height: 1;
+  background: var(--lk-ink);
+  color: #fff;
+  margin-top: 2px;
+}
+.lk-alert--success { background: var(--lk-success-soft); border-color: #B9DCC5; }
+.lk-alert--success .lk-alert__icon { background: var(--lk-success); }
+.lk-alert--error { background: var(--lk-danger-soft); border-color: #F0C4BF; }
+.lk-alert--error .lk-alert__icon { background: var(--lk-danger); }
+.lk-alert--draft { background: var(--lk-accent-soft); border-color: #F2DE7A; color: var(--lk-accent-ink); }
+.lk-alert--draft .lk-alert__icon { background: var(--lk-accent); color: var(--lk-accent-ink); }
+.lk-alert p { margin: 0; }
+
+/* ---------- Top bar ---------- */
+.lk-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lk-space-3);
+  flex-wrap: wrap;
+  padding: var(--lk-space-3) var(--lk-space-4);
+  background: rgba(236, 236, 234, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--lk-line);
+}
+.lk-topbar__title { margin: 0; font-size: calc(var(--lk-size-lg) * var(--lk-scale)); }
+
+/* ---------- Bottom navigation ---------- */
+.lk-bottomnav {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  background: var(--lk-surface);
+  border-top: 1px solid var(--lk-line);
+  border-radius: var(--lk-radius) var(--lk-radius) 0 0;
+}
+.lk-bottomnav__item {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-height: 60px;
+  padding: var(--lk-space-2) var(--lk-space-1);
+  color: var(--lk-ink-soft);
+  text-decoration: none;
+  font-size: calc(var(--lk-size-xs) * var(--lk-scale));
+  font-weight: 600;
+  line-height: var(--lk-leading-tight);
+  text-align: center;
+}
+.lk-bottomnav__item[aria-current="page"] { color: var(--lk-ink); }
+.lk-bottomnav__icon {
+  width: 28px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--lk-line);
+  margin-bottom: var(--lk-space-1);
+}
+.lk-bottomnav__item[aria-current="page"] .lk-bottomnav__icon { background: var(--lk-accent); }
+
+/* ---------- Dialog (native <dialog>) ---------- */
+.lk-dialog {
+  width: min(420px, calc(100% - 32px));
+  border: 0;
+  border-radius: var(--lk-radius-lg);
+  padding: var(--lk-space-5);
+  background: var(--lk-surface);
+  color: var(--lk-ink);
+  box-shadow: 0 24px 60px rgba(20, 21, 24, 0.25);
+}
+.lk-dialog::backdrop { background: rgba(20, 21, 24, 0.45); }
+.lk-dialog__actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--lk-space-2); margin-top: var(--lk-space-5); }
+
+/* ---------- Translation status badge ---------- */
+.lk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: calc(var(--lk-size-xs) * var(--lk-scale));
+  font-weight: 700;
+  line-height: 1.6;
+  border: 1px solid transparent;
+}
+.lk-badge::before {
+  font-family: var(--lk-font-latin);
+  font-weight: 700;
+}
+.lk-badge--community-draft { background: var(--lk-accent-soft); color: var(--lk-accent-ink); border-color: #F2DE7A; }
+.lk-badge--community-draft::before { content: "◌"; }
+.lk-badge--native-reviewed { background: var(--lk-info-soft); color: var(--lk-ink); border-color: var(--lk-line-strong); }
+.lk-badge--native-reviewed::before { content: "◐"; }
+.lk-badge--native-verified { background: var(--lk-success-soft); color: var(--lk-success); border-color: #B9DCC5; }
+.lk-badge--native-verified::before { content: "●"; }
+.lk-badge--source { background: var(--lk-surface); color: var(--lk-ink-soft); border-color: var(--lk-line); }
+
+/* "Show draft strings": outline every string still in community draft */
+.lk-show-drafts [data-lk-status="community-draft"] {
+  outline: 2px dashed var(--lk-focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

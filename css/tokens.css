@@ -1,0 +1,78 @@
+/* Lanka UI Starter — design tokens.
+   Change these to re-theme everything. Colours are checked for WCAG AA
+   contrast in the pairs noted; re-check if you change them. */
+:root {
+  /* Colour: Graphite Glass greys with one accent */
+  --lk-ink: #141518;            /* main text — 18.3:1 on --lk-surface */
+  --lk-ink-soft: #5C5F66;       /* secondary text — 6.4:1 on surface, 5.4:1 on canvas */
+  --lk-canvas: #ECECEA;         /* page background */
+  --lk-surface: #FFFFFF;        /* cards, fields */
+  --lk-line: #DDE0E3;           /* borders */
+  --lk-line-strong: #878B92;    /* field borders — 3.4:1 on surface (WCAG non-text 3:1) */
+  --lk-accent: #FFC400;         /* accent fill — never use as text on light */
+  --lk-accent-ink: #2B2100;     /* text on --lk-accent — 10.0:1 */
+  --lk-accent-soft: #FFF0A6;
+  --lk-focus: #8A5A00;          /* focus ring — 5.9:1 on surface, 5.0:1 on canvas */
+  --lk-danger: #A4261D;         /* errors — 7.3:1 on surface, 6.2:1 on danger-soft */
+  --lk-danger-soft: #FBE9E7;
+  --lk-success: #1E6B3A;        /* success — 6.5:1 on surface, 5.7:1 on success-soft */
+  --lk-success-soft: #E6F3EA;
+  --lk-info-soft: #EEF1F4;
+
+  /* Type: one family per script, with safe system fallbacks.
+     Iskoola Pota, Nirmala UI, Latha and the Apple Sangam/MN fonts are
+     named here only as fallbacks; they are not (and may not be) bundled. */
+  --lk-font-latin: "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --lk-font-si: "Noto Sans Sinhala", "Noto Sans", "Iskoola Pota", "Nirmala UI", "Sinhala Sangam MN", "Sinhala MN", system-ui, sans-serif;
+  --lk-font-ta: "Noto Sans Tamil", "Noto Sans", "Latha", "Nirmala UI", "Tamil Sangam MN", "Tamil MN", system-ui, sans-serif;
+
+  /* Type scale (rem). Body starts at 16px; Sinhala and Tamil get a
+     slightly larger base and taller lines for marks above and below. */
+  --lk-size-xs: 0.8125rem;
+  --lk-size-sm: 0.9375rem;
+  --lk-size-md: 1rem;
+  --lk-size-lg: 1.25rem;
+  --lk-size-xl: 1.5rem;
+  --lk-size-2xl: 2rem;
+  --lk-leading-tight: 1.25;
+  --lk-leading-body: 1.5;
+  --lk-scale: 1;                /* per-language size multiplier */
+
+  /* Space, shape, motion */
+  --lk-space-1: 4px;
+  --lk-space-2: 8px;
+  --lk-space-3: 12px;
+  --lk-space-4: 16px;
+  --lk-space-5: 24px;
+  --lk-space-6: 32px;
+  --lk-space-7: 48px;
+  --lk-radius-sm: 10px;
+  --lk-radius: 16px;
+  --lk-radius-lg: 24px;
+  --lk-touch: 48px;             /* minimum touch target */
+  --lk-shadow: 0 1px 2px rgba(20, 21, 24, 0.06), 0 8px 24px rgba(20, 21, 24, 0.08);
+  --lk-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Per-language settings. Starting values, to be confirmed on real devices. */
+:lang(si) {
+  --lk-font: var(--lk-font-si);
+  --lk-scale: 1.0625;
+  --lk-leading-body: 1.7;
+  --lk-leading-tight: 1.45;
+  --lk-size-xs: 0.875rem;       /* 14px floor before scaling, for marks above and below */
+}
+:lang(ta) {
+  --lk-font: var(--lk-font-ta);
+  --lk-scale: 1.0625;
+  --lk-leading-body: 1.75;
+  --lk-leading-tight: 1.5;
+  --lk-size-xs: 0.875rem;
+}
+:lang(en) {
+  --lk-font: var(--lk-font-latin);
+  --lk-scale: 1;
+  --lk-leading-body: 1.5;
+  --lk-leading-tight: 1.25;
+  --lk-size-xs: 0.8125rem;
+}

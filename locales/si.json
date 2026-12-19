@@ -1,0 +1,512 @@
+{
+  "$comment": "Every string is a community draft: written with AI assistance and not yet checked by a native speaker. See CONTRIBUTING-TRANSLATIONS.md.",
+  "locale": "si-LK",
+  "name": "සිංහල",
+  "role": "translation",
+  "strings": {
+    "action.save": {
+      "text": "සුරකින්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.cancel": {
+      "text": "අවලංගු කරන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.settings": {
+      "text": "සැකසීම්",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.search": {
+      "text": "සොයන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.signIn": {
+      "text": "පුරනය වන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "alternatives": [
+        "ඇතුළු වන්න"
+      ],
+      "note": "Sinhala: coined computing term; the everyday ඇතුළු වන්න may suit more people. To validate."
+    },
+    "action.signOut": {
+      "text": "වරනය වන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "alternatives": [
+        "ඉවත් වන්න"
+      ],
+      "note": "Sinhala: coined computing term; ඉවත් වන්න is the everyday alternative. To validate."
+    },
+    "action.language": {
+      "text": "භාෂාව",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.back": {
+      "text": "ආපසු",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.next": {
+      "text": "ඊළඟ",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.close": {
+      "text": "වසන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.delete": {
+      "text": "මකන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.edit": {
+      "text": "සංස්කරණය කරන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "alternatives": [
+        "එඩිට් කරන්න"
+      ],
+      "note": "Sinhala: formal; many people use the loanword. To validate."
+    },
+    "action.loading": {
+      "text": "පූරණය වෙමින්…",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: formal; to validate."
+    },
+    "action.error": {
+      "text": "දෝෂයකි",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: formal; to validate."
+    },
+    "action.tryAgain": {
+      "text": "නැවත උත්සාහ කරන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.home": {
+      "text": "මුල් පිටුව",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.menu": {
+      "text": "මෙනුව",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.profile": {
+      "text": "පැතිකඩ",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.notifications": {
+      "text": "දැනුම්දීම්",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.help": {
+      "text": "උදව්",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.yes": {
+      "text": "ඔව්",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.no": {
+      "text": "නැත",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: formal; to validate.",
+      "alternatives": [
+        "නෑ"
+      ]
+    },
+    "action.ok": {
+      "text": "හරි",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.requiredField": {
+      "text": "අවශ්‍ය ක්ෂේත්‍රය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: formal. To validate."
+    },
+    "action.showPassword": {
+      "text": "මුරපදය පෙන්වන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.hidePassword": {
+      "text": "මුරපදය සඟවන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "app.title": {
+      "text": "Lanka UI Starter",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Product name: not translated."
+    },
+    "app.tagline": {
+      "text": "ඉංග්‍රීසි, සිංහල සහ දෙමළ භාෂාවලින් අතුරුමුහුණත් සෑදීමට ආරම්භක කට්ටලයක්.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "app.draftBanner": {
+      "text": "සිංහල සහ දෙමළ පෙළ ප්‍රජා කෙටුම්පතකි. එය තවම මව්බස කතා කරන්නන් විසින් පරීක්ෂා කර නැත.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "language.changed": {
+      "text": "භාෂාව {language} ලෙස වෙනස් විය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.letters": {
+      "text": "අකුරු සහ පෙළ",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.components": {
+      "text": "සංරචක",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.formatting": {
+      "text": "දින, අංක සහ මුදල්",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.sideBySide": {
+      "text": "පැත්තෙන් පැත්තට",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.status": {
+      "text": "පරිවර්තන තත්ත්වය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.rendering": {
+      "text": "අකුරු පෙන්වීමේ පරීක්ෂණය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "letters.note": {
+      "text": "එක් එක් භාෂාවට තමන්ගේම අකුරු වර්ගයක්, මඳක් විශාල ප්‍රමාණයක් සහ උස පේළි ලැබේ. එවිට අකුරු ඉහළ සහ පහළ ලකුණුවලට ඉඩ ලැබේ.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "render.note": {
+      "text": "කිසියම් අකුරක් කොටුවක් හෝ කැඩුණු හැඩයක් ලෙස පෙනේ නම්, අකුරු වර්ගය නිවැරදිව පූරණය වී නැත.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "sideBySide.note": {
+      "text": "එකම සංරචක භාෂා තුනෙන්ම එකවර.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.name.label": {
+      "text": "ඔබගේ නම",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.name.help": {
+      "text": "ඔබට ආචාර කිරීමට අපි එය භාවිත කරමු.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: formal; to validate."
+    },
+    "form.password.label": {
+      "text": "මුරපදය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.requiredError": {
+      "text": "මෙම ක්ෂේත්‍රය අවශ්‍යයි.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "greeting": {
+      "text": "ආයුබෝවන්, {name}",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "card.title": {
+      "text": "සාදරයෙන් පිළිගනිමු",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "card.body": {
+      "text": "මෙම කාඩ්පත එක් එක් භාෂාවට ගැළපෙන ලෙස ඉඩ සකසයි.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "alert.saved": {
+      "text": "ඔබගේ වෙනස්කම් සුරැකිණි.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "alert.error": {
+      "text": "යම් දෝෂයක් සිදු විය. නැවත උත්සාහ කරන්න.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "dialog.delete.title": {
+      "text": "මෙම අයිතමය මකන්නද?",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "dialog.delete.body": {
+      "text": "මෙය ආපසු හැරවිය නොහැක.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "count.label": {
+      "text": "කීයක්ද?",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.today": {
+      "text": "අද",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.number": {
+      "text": "අංකය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.money": {
+      "text": "මුදල",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.relative": {
+      "text": "සාපේක්ෂ කාලය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.list": {
+      "text": "ලැයිස්තුව",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.sorted": {
+      "text": "පිළිවෙළට",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.note": {
+      "text": "මෙම ආකෘති ඔබගේ බ්‍රවුසරයෙන් පැමිණේ. එය Unicode CLDR දත්ත භාවිත කරයි.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.community-draft": {
+      "text": "ප්‍රජා කෙටුම්පත",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.native-reviewed": {
+      "text": "මව්බස් සමාලෝචිත",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: shortened for a badge; register to validate."
+    },
+    "status.native-verified": {
+      "text": "මව්බස් තහවුරු කළ",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: shortened for a badge; register to validate."
+    },
+    "status.source": {
+      "text": "මූල පෙළ",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.missing": {
+      "text": "පරිවර්තනය නැත",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.checked": {
+      "text": "පෙළ {total}න් {checked}ක් මව්බස කතා කරන්නෙකු පරීක්ෂා කර ඇත",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: is පෙළ the right word for UI strings? To validate."
+    },
+    "control.showDrafts": {
+      "text": "කෙටුම්පත් පෙළ සලකුණු කරන්න",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "control.pseudo": {
+      "text": "දිගු පෙළ පරීක්ෂණය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "notifications.count": {
+      "text": {
+        "one": "නව දැනුම්දීම් {count}ක්",
+        "other": "නව දැනුම්දීම් {count}ක්"
+      },
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Sinhala: CLDR treats 0 and 1 as \"one\". Is the plural noun natural with 1, or is නව දැනුම්දීමක් better? To validate."
+    },
+    "nav.example": {
+      "text": "උදාහරණ සංචාලනය",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    }
+  }
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <title>Lanka UI Starter</title>
+  <meta name="description" content="An open-source starter kit for web interfaces in English, Sinhala and Tamil: typography, components, string status labels and tests.">
+  <meta name="theme-color" content="#ECECEA">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/lanka.css">
+  <link rel="stylesheet" href="css/demo.css">
+  <script type="module" src="js/demo.js"></script>
+</head>
+<body>
+  <a class="demo-skip lk-btn lk-btn--accent" href="#main" lang="en">Skip to content</a>
+  <p id="announcer" class="lk-visually-hidden" role="status" aria-live="polite"></p>
+
+  <header class="lk-topbar">
+    <p class="lk-topbar__title" data-lk="app.title">Lanka UI Starter</p>
+    <div class="lk-switcher" role="group" aria-label="Language" data-lk-attr="aria-label:action.language" id="switcher">
+      <button type="button" class="lk-switcher__option" data-lang="en" lang="en" aria-pressed="false">English</button>
+      <button type="button" class="lk-switcher__option" data-lang="si" lang="si" aria-pressed="false">සිංහල</button>
+      <button type="button" class="lk-switcher__option" data-lang="ta" lang="ta" aria-pressed="false">தமிழ்</button>
+    </div>
+  </header>
+
+  <main id="main" class="demo">
+    <section class="demo-hero">
+      <h1 data-lk="app.title">Lanka UI Starter</h1>
+      <p class="demo-lead" data-lk="app.tagline">A starter kit for interfaces in English, Sinhala and Tamil.</p>
+      <div class="lk-alert lk-alert--draft" role="note">
+        <span class="lk-alert__icon" aria-hidden="true">!</span>
+        <p data-lk="app.draftBanner">Sinhala and Tamil text is a community draft. It hasn't been checked by native speakers yet.</p>
+      </div>
+      <div class="demo-controls">
+        <label class="demo-toggle"><input type="checkbox" id="toggle-drafts"> <span data-lk="control.showDrafts">Outline draft strings</span></label>
+        <label class="demo-toggle"><input type="checkbox" id="toggle-pseudo"> <span data-lk="control.pseudo">Long-text test</span></label>
+      </div>
+      <noscript><p class="demo-noscript" lang="en">This demo needs JavaScript to switch languages. The kit's CSS works without it.</p></noscript>
+    </section>
+
+    <!-- Letters and text -->
+    <section class="demo-section" aria-labelledby="h-letters">
+      <h2 id="h-letters" data-lk="section.letters">Letters and text</h2>
+      <p class="demo-note" data-lk="letters.note"></p>
+      <div class="demo-columns">
+        <article class="demo-type lk-card" lang="en" data-lk-lang="en">
+          <p class="demo-type__tag">English · Noto Sans</p>
+          <h3 data-lk="card.title"></h3>
+          <p data-lk="app.tagline"></p>
+          <p class="demo-type__small" data-lk="form.name.help"></p>
+        </article>
+        <article class="demo-type lk-card" lang="si" data-lk-lang="si">
+          <p class="demo-type__tag" lang="en">Sinhala · Noto Sans Sinhala</p>
+          <h3 data-lk="card.title"></h3>
+          <p data-lk="app.tagline"></p>
+          <p class="demo-type__small" data-lk="form.name.help"></p>
+        </article>
+        <article class="demo-type lk-card" lang="ta" data-lk-lang="ta">
+          <p class="demo-type__tag" lang="en">Tamil · Noto Sans Tamil</p>
+          <h3 data-lk="card.title"></h3>
+          <p data-lk="app.tagline"></p>
+          <p class="demo-type__small" data-lk="form.name.help"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Components in the chosen language -->
+    <section class="demo-section" aria-labelledby="h-components">
+      <h2 id="h-components" data-lk="section.components">Components</h2>
+      <div class="demo-grid">
+        <div class="lk-card">
+          <h3 class="lk-card__title" id="greeting" data-lk="card.title">Welcome</h3>
+          <p class="lk-card__meta" data-lk="card.body"></p>
+          <form id="demo-form" novalidate>
+            <div class="lk-field">
+              <label class="lk-field__label" for="name"><span data-lk="form.name.label">Your name</span><span class="lk-field__required" aria-hidden="true">*</span></label>
+              <input class="lk-field__input" id="name" name="name" autocomplete="name" required aria-describedby="name-help name-error">
+              <p class="lk-field__help" id="name-help" data-lk="form.name.help"></p>
+              <p class="lk-field__error" id="name-error"></p>
+            </div>
+            <div class="lk-field">
+              <label class="lk-field__label" for="password" data-lk="form.password.label">Password</label>
+              <div class="lk-field__row">
+                <input class="lk-field__input" id="password" name="password" type="password" autocomplete="new-password">
+                <button type="button" class="lk-btn lk-btn--secondary" id="toggle-password" aria-controls="password" aria-pressed="false" data-lk="action.showPassword">Show password</button>
+              </div>
+            </div>
+            <div class="lk-card__actions">
+              <button type="submit" class="lk-btn lk-btn--primary" data-lk="action.save">Save</button>
+              <button type="reset" class="lk-btn lk-btn--secondary" data-lk="action.cancel">Cancel</button>
+              <button type="button" class="lk-btn lk-btn--danger" id="open-delete" data-lk="action.delete">Delete</button>
+            </div>
+          </form>
+          <div id="form-result" class="demo-result" aria-live="polite"></div>
+        </div>
+
+        <div class="demo-stack">
+          <div class="lk-card">
+            <h3 class="lk-card__title" data-lk="action.notifications">Notifications</h3>
+            <label class="lk-field__label" for="count" data-lk="count.label">How many?</label>
+            <input type="range" id="count" min="0" max="12" value="3" class="demo-range">
+            <p class="demo-plural" id="plural-out"></p>
+            <p class="demo-small" id="plural-cat" lang="en"></p>
+          </div>
+          <div class="lk-alert lk-alert--success" role="note">
+            <span class="lk-alert__icon" aria-hidden="true">✓</span>
+            <p data-lk="alert.saved"></p>
+          </div>
+          <div class="lk-alert lk-alert--error" role="note">
+            <span class="lk-alert__icon" aria-hidden="true">!</span>
+            <p data-lk="alert.error"></p>
+          </div>
+          <nav class="lk-bottomnav" aria-label="Example navigation" data-lk-attr="aria-label:nav.example">
+            <a class="lk-bottomnav__item" href="#main" aria-current="page"><span class="lk-bottomnav__icon" aria-hidden="true"></span><span data-lk="action.home"></span></a>
+            <a class="lk-bottomnav__item" href="#main"><span class="lk-bottomnav__icon" aria-hidden="true"></span><span data-lk="action.search"></span></a>
+            <a class="lk-bottomnav__item" href="#main"><span class="lk-bottomnav__icon" aria-hidden="true"></span><span data-lk="action.notifications"></span></a>
+            <a class="lk-bottomnav__item" href="#main"><span class="lk-bottomnav__icon" aria-hidden="true"></span><span data-lk="action.profile"></span></a>
+          </nav>
+        </div>
+      </div>
+
+      <dialog class="lk-dialog" id="delete-dialog" aria-labelledby="delete-title" aria-describedby="delete-body">
+        <h3 id="delete-title" data-lk="dialog.delete.title">Delete this item?</h3>
+        <p id="delete-body" data-lk="dialog.delete.body">You can't undo this.</p>
+        <form method="dialog" class="lk-dialog__actions">
+          <button class="lk-btn lk-btn--secondary" value="cancel" data-lk="action.cancel">Cancel</button>
+          <button class="lk-btn lk-btn--danger" value="delete" data-lk="action.delete">Delete</button>
+        </form>
+      </dialog>
+    </section>
+
+    <!-- Formatting -->
+    <section class="demo-section" aria-labelledby="h-format">
+      <h2 id="h-format" data-lk="section.formatting">Dates, numbers and money</h2>
+      <div class="lk-card">
+        <dl class="demo-formats" id="formats"></dl>
+        <p class="demo-small" data-lk="fmt.note"></p>
+      </div>
+    </section>
+
+    <!-- Side by side -->
+    <section class="demo-section" aria-labelledby="h-side">
+      <h2 id="h-side" data-lk="section.sideBySide">Side by side</h2>
+      <p class="demo-note" data-lk="sideBySide.note"></p>
+      <div class="demo-phones" id="phones"></div>
+      <template id="phone-template">
+        <div class="demo-phone">
+          <p class="demo-phone__label"></p>
+          <div class="demo-phone__screen">
+            <p class="demo-phone__bar" data-lk="app.title"></p>
+            <div class="demo-phone__body">
+              <h3 data-lk="card.title"></h3>
+              <p class="demo-small" data-lk="card.body"></p>
+              <div class="lk-field">
+                <label class="lk-field__label"><span data-lk="form.name.label"></span></label>
+                <input class="lk-field__input" tabindex="-1" aria-hidden="true" readonly>
+              </div>
+              <div class="lk-card__actions">
+                <span class="lk-btn lk-btn--primary" data-lk="action.save"></span>
+                <span class="lk-btn lk-btn--secondary" data-lk="action.cancel"></span>
+              </div>
+            </div>
+            <div class="lk-bottomnav" aria-hidden="true">
+              <span class="lk-bottomnav__item" aria-current="page"><span class="lk-bottomnav__icon"></span><span data-lk="action.home"></span></span>
+              <span class="lk-bottomnav__item"><span class="lk-bottomnav__icon"></span><span data-lk="action.search"></span></span>
+              <span class="lk-bottomnav__item"><span class="lk-bottomnav__icon"></span><span data-lk="action.settings"></span></span>
+            </div>
+          </div>
+        </div>
+      </template>
+    </section>
+
+    <!-- Rendering test -->
+    <section class="demo-section" aria-labelledby="h-render">
+      <h2 id="h-render" data-lk="section.rendering">Letter rendering test</h2>
+      <p class="demo-note" data-lk="render.note"></p>
+      <div class="lk-card demo-render">
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Sinhala vowel signs</span><span class="demo-render__text" lang="si">කා කැ කෑ කි කී කු කූ කෘ කෙ කේ කෛ කො කෝ කෞ කං කඃ</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Sinhala joined forms (ZWJ)</span><span class="demo-render__text" lang="si">ක්‍ය ක්‍ර ර්‍ක න්‍ද ශ්‍රී</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Sinhala touching letters (ZWJ first)</span><span class="demo-render__text" lang="si">න‍්ද ක‍්ව ද‍්ධ ට‍්ඨ</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Sinhala special forms</span><span class="demo-render__text" lang="si">රු රූ ළු · ඥ ඳ ඟ ඬ ඹ</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Sinhala place names</span><span class="demo-render__text" lang="si">ශ්‍රී ලංකාව · කොළඹ · මහනුවර</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Tamil vowel signs</span><span class="demo-render__text" lang="ta">கா கி கீ கு கூ கெ கே கை கொ கோ கௌ க்</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Tamil u and uu forms</span><span class="demo-render__text" lang="ta">டி டீ சு ஞு டு ணு து நு மு ரு லு ளு று னு சூ டூ ஶ</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Tamil Grantha and ligatures</span><span class="demo-render__text" lang="ta">ஜ ஷ ஸ ஹ க்ஷ ஸ்ரீ</span></div>
+        <div class="demo-render__row"><span class="demo-render__what" lang="en">Tamil place names</span><span class="demo-render__text" lang="ta">இலங்கை · கொழும்பு · யாழ்ப்பாணம்</span></div>
+      </div>
+    </section>
+
+    <!-- Translation status -->
+    <section class="demo-section" aria-labelledby="h-status">
+      <h2 id="h-status" data-lk="section.status">Translation status</h2>
+      <div class="demo-status" id="status"></div>
+      <p class="demo-legend">
+        <span class="lk-badge lk-badge--community-draft" data-lk="status.community-draft"></span>
+        <span class="lk-badge lk-badge--native-reviewed" data-lk="status.native-reviewed"></span>
+        <span class="lk-badge lk-badge--native-verified" data-lk="status.native-verified"></span>
+      </p>
+    </section>
+  </main>
+
+  <footer class="demo-foot" lang="en">
+    <p>Code: MIT licence. Fonts: Noto Sans, Noto Sans Sinhala and Noto Sans Tamil, SIL Open Font License 1.1.</p>
+    <p>Formats come from your browser's built-in Intl APIs (Unicode CLDR data). Read the README to fork it, and CONTRIBUTING-TRANSLATIONS to help review translations.</p>
+  </footer>
+</body>
+</html>

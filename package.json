@@ -1,0 +1,13 @@
+{
+  "name": "lanka-ui-starter",
+  "version": "0.1.0",
+  "description": "An open-source starter kit for web interfaces in English, Sinhala and Tamil.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "node scripts/check-strings.mjs",
+    "test": "node scripts/check-strings.mjs && node scripts/test-i18n.mjs",
+    "start": "python3 -m http.server 8000"
+  }
+}

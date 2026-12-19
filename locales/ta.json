@@ -1,0 +1,498 @@
+{
+  "$comment": "Every string is a community draft: written with AI assistance and not yet checked by a native speaker. See CONTRIBUTING-TRANSLATIONS.md.",
+  "locale": "ta-LK",
+  "name": "தமிழ்",
+  "role": "translation",
+  "strings": {
+    "action.save": {
+      "text": "சேமி",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.cancel": {
+      "text": "ரத்துசெய்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.settings": {
+      "text": "அமைப்புகள்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.search": {
+      "text": "தேடு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.signIn": {
+      "text": "உள்நுழை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.signOut": {
+      "text": "வெளியேறு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.language": {
+      "text": "மொழி",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.back": {
+      "text": "பின்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.next": {
+      "text": "அடுத்து",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.close": {
+      "text": "மூடு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.delete": {
+      "text": "நீக்கு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.edit": {
+      "text": "திருத்து",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.loading": {
+      "text": "ஏற்றுகிறது…",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Tamil: Sri Lankan preference not known. To validate."
+    },
+    "action.error": {
+      "text": "பிழை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.tryAgain": {
+      "text": "மீண்டும் முயலவும்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "alternatives": [
+        "மீண்டும் முயல்"
+      ],
+      "note": "Tamil: polite form; the plain button form மீண்டும் முயல் may fit the button rule better. To validate."
+    },
+    "action.home": {
+      "text": "முகப்பு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.menu": {
+      "text": "மெனு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "alternatives": [
+        "பட்டியல்"
+      ],
+      "note": "Tamil: Sri Lankan vs Indian usage not known. To validate."
+    },
+    "action.profile": {
+      "text": "சுயவிவரம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Tamil: Sri Lankan preference not known. To validate."
+    },
+    "action.notifications": {
+      "text": "அறிவிப்புகள்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.help": {
+      "text": "உதவி",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.yes": {
+      "text": "ஆம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.no": {
+      "text": "இல்லை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.ok": {
+      "text": "சரி",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.requiredField": {
+      "text": "கட்டாயப் புலம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.showPassword": {
+      "text": "கடவுச்சொல்லைக் காட்டு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "action.hidePassword": {
+      "text": "கடவுச்சொல்லை மறை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "app.title": {
+      "text": "Lanka UI Starter",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12",
+      "note": "Product name: not translated."
+    },
+    "app.tagline": {
+      "text": "ஆங்கிலம், சிங்களம், தமிழ் மொழிகளில் இடைமுகங்களை உருவாக்க ஒரு தொடக்கக் கருவித்தொகுப்பு.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "app.draftBanner": {
+      "text": "சிங்கள, தமிழ் உரை சமூக வரைவு ஆகும். இதை இன்னும் தாய்மொழியாளர்கள் சரிபார்க்கவில்லை.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "language.changed": {
+      "text": "மொழி {language} ஆக மாற்றப்பட்டது",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.letters": {
+      "text": "எழுத்துகளும் உரையும்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.components": {
+      "text": "கூறுகள்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.formatting": {
+      "text": "தேதிகள், எண்கள், பணம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.sideBySide": {
+      "text": "அருகருகே",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.status": {
+      "text": "மொழிபெயர்ப்பு நிலை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "section.rendering": {
+      "text": "எழுத்துக் காட்சிச் சோதனை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "letters.note": {
+      "text": "ஒவ்வொரு மொழிக்கும் தனி எழுத்துரு, சற்றுப் பெரிய அளவு, உயரமான வரிகள் உள்ளன. இதனால் எழுத்துகளின் மேலும் கீழும் உள்ள குறிகளுக்கு இடம் கிடைக்கிறது.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "render.note": {
+      "text": "ஏதேனும் எழுத்து பெட்டியாகவோ உடைந்த வடிவமாகவோ தெரிந்தால், எழுத்துரு சரியாக ஏற்றப்படவில்லை.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "sideBySide.note": {
+      "text": "ஒரே கூறுகள், மூன்று மொழிகளிலும் ஒரே நேரத்தில்.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.name.label": {
+      "text": "உங்கள் பெயர்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.name.help": {
+      "text": "உங்களை வரவேற்க இதைப் பயன்படுத்துவோம்.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.password.label": {
+      "text": "கடவுச்சொல்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "form.requiredError": {
+      "text": "இந்தப் புலம் கட்டாயம்.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "greeting": {
+      "text": "வணக்கம், {name}",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "card.title": {
+      "text": "வரவேற்கிறோம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "card.body": {
+      "text": "இந்த அட்டை ஒவ்வொரு மொழிக்கும் ஏற்ப இடைவெளியை மாற்றுகிறது.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "alert.saved": {
+      "text": "உங்கள் மாற்றங்கள் சேமிக்கப்பட்டன.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "alert.error": {
+      "text": "ஏதோ தவறு நடந்தது. மீண்டும் முயலவும்.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "dialog.delete.title": {
+      "text": "இந்த உருப்படியை நீக்கவா?",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "dialog.delete.body": {
+      "text": "இதைத் திரும்பப் பெற முடியாது.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "count.label": {
+      "text": "எத்தனை?",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.today": {
+      "text": "இன்று",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.number": {
+      "text": "எண்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.money": {
+      "text": "பணம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.relative": {
+      "text": "சார்பு நேரம்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.list": {
+      "text": "பட்டியல்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.sorted": {
+      "text": "வரிசைப்படி",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "fmt.note": {
+      "text": "இந்த வடிவங்கள் உங்கள் உலாவியிலிருந்து வருகின்றன. அது Unicode CLDR தரவைப் பயன்படுத்துகிறது.",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.community-draft": {
+      "text": "சமூக வரைவு",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.native-reviewed": {
+      "text": "தாய்மொழியாளர் மதிப்பாய்வு செய்தது",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.native-verified": {
+      "text": "தாய்மொழியாளர் உறுதிசெய்தது",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.source": {
+      "text": "மூல உரை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.missing": {
+      "text": "மொழிபெயர்ப்பு இல்லை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "status.checked": {
+      "text": "தாய்மொழியாளர் சரிபார்த்தவை: {checked} / {total}",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "control.showDrafts": {
+      "text": "வரைவு உரைகளைக் குறிக்கவும்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "control.pseudo": {
+      "text": "நீண்ட உரைச் சோதனை",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "notifications.count": {
+      "text": {
+        "one": "{count} புதிய அறிவிப்பு",
+        "other": "{count} புதிய அறிவிப்புகள்"
+      },
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    },
+    "nav.example": {
+      "text": "எடுத்துக்காட்டு வழிசெலுத்தல்",
+      "status": "community-draft",
+      "reviewer": null,
+      "reviewedOn": null,
+      "source": "ai-draft-2026-12"
+    }
+  }
+}

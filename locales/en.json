@@ -1,0 +1,223 @@
+{
+  "$comment": "English is the source language.",
+  "locale": "en-LK",
+  "name": "English",
+  "role": "source",
+  "strings": {
+    "action.save": {
+      "text": "Save"
+    },
+    "action.cancel": {
+      "text": "Cancel"
+    },
+    "action.settings": {
+      "text": "Settings"
+    },
+    "action.search": {
+      "text": "Search"
+    },
+    "action.signIn": {
+      "text": "Sign in",
+      "note": "Sinhala: coined computing term; the everyday ඇතුළු වන්න may suit more people. To validate."
+    },
+    "action.signOut": {
+      "text": "Sign out",
+      "note": "Sinhala: coined computing term; ඉවත් වන්න is the everyday alternative. To validate."
+    },
+    "action.language": {
+      "text": "Language"
+    },
+    "action.back": {
+      "text": "Back"
+    },
+    "action.next": {
+      "text": "Next"
+    },
+    "action.close": {
+      "text": "Close"
+    },
+    "action.delete": {
+      "text": "Delete"
+    },
+    "action.edit": {
+      "text": "Edit",
+      "note": "Sinhala: formal; many people use the loanword. To validate."
+    },
+    "action.loading": {
+      "text": "Loading…",
+      "note": "Tamil: Sri Lankan preference not known. To validate."
+    },
+    "action.error": {
+      "text": "Error"
+    },
+    "action.tryAgain": {
+      "text": "Try again"
+    },
+    "action.home": {
+      "text": "Home"
+    },
+    "action.menu": {
+      "text": "Menu",
+      "note": "Tamil: Sri Lankan vs Indian usage not known. To validate."
+    },
+    "action.profile": {
+      "text": "Profile",
+      "note": "Tamil: Sri Lankan preference not known. To validate."
+    },
+    "action.notifications": {
+      "text": "Notifications"
+    },
+    "action.help": {
+      "text": "Help"
+    },
+    "action.yes": {
+      "text": "Yes"
+    },
+    "action.no": {
+      "text": "No"
+    },
+    "action.ok": {
+      "text": "OK"
+    },
+    "action.requiredField": {
+      "text": "Required field",
+      "note": "Sinhala: formal. To validate."
+    },
+    "action.showPassword": {
+      "text": "Show password"
+    },
+    "action.hidePassword": {
+      "text": "Hide password"
+    },
+    "app.title": {
+      "text": "Lanka UI Starter",
+      "note": "Product name: not translated."
+    },
+    "app.tagline": {
+      "text": "A starter kit for interfaces in English, Sinhala and Tamil."
+    },
+    "app.draftBanner": {
+      "text": "Sinhala and Tamil text is a community draft. It hasn't been checked by native speakers yet."
+    },
+    "language.changed": {
+      "text": "Language changed to {language}"
+    },
+    "section.letters": {
+      "text": "Letters and text"
+    },
+    "section.components": {
+      "text": "Components"
+    },
+    "section.formatting": {
+      "text": "Dates, numbers and money"
+    },
+    "section.sideBySide": {
+      "text": "Side by side"
+    },
+    "section.status": {
+      "text": "Translation status"
+    },
+    "section.rendering": {
+      "text": "Letter rendering test"
+    },
+    "letters.note": {
+      "text": "Each language gets its own font, a slightly larger size and taller lines, so marks above and below the letters have room."
+    },
+    "render.note": {
+      "text": "If any letter shows as a box or a broken shape, the font isn't loading correctly."
+    },
+    "sideBySide.note": {
+      "text": "The same components in all three languages at once."
+    },
+    "form.name.label": {
+      "text": "Your name"
+    },
+    "form.name.help": {
+      "text": "We'll use it to say hello."
+    },
+    "form.password.label": {
+      "text": "Password"
+    },
+    "form.requiredError": {
+      "text": "This field is required."
+    },
+    "greeting": {
+      "text": "Hello, {name}"
+    },
+    "card.title": {
+      "text": "Welcome"
+    },
+    "card.body": {
+      "text": "This card adjusts its spacing for each language."
+    },
+    "alert.saved": {
+      "text": "Your changes were saved."
+    },
+    "alert.error": {
+      "text": "Something went wrong. Please try again."
+    },
+    "dialog.delete.title": {
+      "text": "Delete this item?"
+    },
+    "dialog.delete.body": {
+      "text": "You can't undo this."
+    },
+    "count.label": {
+      "text": "How many?"
+    },
+    "fmt.today": {
+      "text": "Today"
+    },
+    "fmt.number": {
+      "text": "Number"
+    },
+    "fmt.money": {
+      "text": "Money"
+    },
+    "fmt.relative": {
+      "text": "Relative time"
+    },
+    "fmt.list": {
+      "text": "List"
+    },
+    "fmt.sorted": {
+      "text": "Sorted"
+    },
+    "fmt.note": {
+      "text": "These formats come from your browser, which uses Unicode CLDR data."
+    },
+    "status.community-draft": {
+      "text": "Community draft"
+    },
+    "status.native-reviewed": {
+      "text": "Native-reviewed"
+    },
+    "status.native-verified": {
+      "text": "Native-verified"
+    },
+    "status.source": {
+      "text": "Source text"
+    },
+    "status.missing": {
+      "text": "Missing"
+    },
+    "status.checked": {
+      "text": "{checked} of {total} strings checked by a native speaker"
+    },
+    "control.showDrafts": {
+      "text": "Outline draft strings"
+    },
+    "control.pseudo": {
+      "text": "Long-text test"
+    },
+    "notifications.count": {
+      "text": {
+        "one": "{count} new notification",
+        "other": "{count} new notifications"
+      }
+    },
+    "nav.example": {
+      "text": "Example navigation"
+    }
+  }
+}
